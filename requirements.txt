@@ -1,0 +1,15 @@
+# All projects in this repo (Python 3.10+). Install: pip install -r requirements.txt
+# coding_agent has extra packages for its workspace: see coding_agent/requirements.txt
+
+google-adk[mcp]==2.14.1           # every agent; [mcp] for mcp_agent and coding_agent
+google-genai==2.34.0              # types.Content / GenerateContentConfig
+python-dotenv==1.2.4              # load .env in scripts
+pydantic==2.14.3                  # structured output schemas
+
+langchain-tavily==0.2.18          # tavily_search_agent, combined_tool_agent
+litellm==1.110.1                  # adklearn_bot (OpenAI via LiteLLM)
+
+streamlit==1.67.0                 # runner_chatbot_demo UI
+aiosqlite==0.22.1                 # runner_chatbot_demo DatabaseSessionService (SQLite)
+
+google-cloud-agentplatform==2.11.0  # memory_demo: Vertex AI Memory Bank scripts
